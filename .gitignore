@@ -1,0 +1,30 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+Env/
+
+# Python caching
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment configuration secrets
+.env
+.env.local
+.env.production
+.env.development
+.env.staging
+
+# SQLite Databases & logs
+database/*.db
+*.db
+*.log
+
+# File uploads (keep structure, ignore uploads)
+uploads/*
+!uploads/.gitkeep
+
+# Vector cache indices (keep structure, ignore cache files)
+embeddings/*.json
+!embeddings/.gitkeep
